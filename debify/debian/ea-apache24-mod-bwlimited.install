@@ -1,2 +1,0 @@
-debian/tmp/etc/apache2/conf.modules.d/490_mod_bwlimited.conf /etc/apache2/conf.modules.d
-debian/tmp/usr/lib64/apache2/modules/mod_bwlimited.so /usr/lib64/apache2/modules
